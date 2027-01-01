@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#0B0C10</color>
+    <color name="white">#FAFAFA</color>
+    <color name="secondary">#B7BAC5</color>
+    <color name="accent">#FF3548</color>
+    <color name="panel">#23252D</color>
+    <color name="ripple">#22FFFFFF</color>
+</resources>

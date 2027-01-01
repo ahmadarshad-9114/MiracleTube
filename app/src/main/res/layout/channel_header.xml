@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingBottom="6dp">
+
+    <LinearLayout
+        android:id="@+id/profile"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/banner"
+            android:layout_width="match_parent" android:layout_height="104dp"
+            android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+            android:scaleType="centerCrop" android:background="@drawable/bg_thumb"
+            android:contentDescription="@null" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:padding="14dp" android:gravity="center_vertical">
+            <FrameLayout
+                android:id="@+id/portrait"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_avatar">
+                <TextView android:id="@+id/initial" style="@style/GlassText.Title"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:textSize="24sp" />
+                <ImageView android:id="@+id/avatar"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:scaleType="centerCrop" android:contentDescription="@null" />
+            </FrameLayout>
+            <LinearLayout
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/name" style="@style/GlassText.Title"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textSize="24sp" android:letterSpacing="-0.035" />
+                <TextView
+                    android:id="@+id/subscribers" style="@style/GlassText.Caption"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textSize="14sp" android:layout_marginTop="5dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/bio" style="@style/GlassText.Caption"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="15dp" android:paddingEnd="15dp" android:paddingBottom="9dp"
+            android:textSize="14sp" android:lineSpacingExtra="3dp" android:maxLines="2"
+            android:ellipsize="end" app:drawableEndCompat="@drawable/ic_down" android:drawablePadding="10dp" />
+
+        <TextView
+            android:id="@+id/section" style="@style/GlassText.Title"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="14dp" android:layout_marginTop="5dp"
+            android:layout_marginBottom="6dp" android:visibility="gone" />
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabs" android:layout_width="match_parent" android:layout_height="48dp"
+            android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+            android:layout_marginTop="5dp" android:layout_marginBottom="8dp"
+            app:tabMode="fixed" app:tabGravity="fill"
+            app:tabIndicator="@drawable/bg_channel_selected"
+            app:tabIndicatorGravity="stretch" app:tabIndicatorFullWidth="true"
+            app:tabIndicatorColor="@android:color/transparent"
+            app:tabTextColor="@color/secondary" app:tabSelectedTextColor="@color/white"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/message" style="@style/GlassText"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="30dp" android:gravity="center" android:visibility="gone" />
+</LinearLayout>

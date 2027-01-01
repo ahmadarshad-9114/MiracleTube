@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:padding="16dp">
+
+    <FrameLayout
+        android:id="@+id/portrait"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_avatar">
+        <TextView android:id="@+id/initial" style="@style/GlassText.Title"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:gravity="center" android:textSize="24sp" />
+        <ImageView android:id="@+id/avatar"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:scaleType="centerCrop" android:contentDescription="@null" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp" android:orientation="vertical">
+        <TextView
+            android:id="@+id/name"
+            style="@style/GlassText.Title"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:maxLines="2" android:ellipsize="end" android:textSize="17sp"/>
+        <TextView
+            android:id="@+id/meta"
+            style="@style/GlassText.Caption"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:textSize="13sp" android:maxLines="2" android:ellipsize="end"/>
+    </LinearLayout>
+    <ImageView android:layout_width="20dp" android:layout_height="20dp"
+        android:contentDescription="@null" android:src="@drawable/ic_chevron"/>
+</LinearLayout>

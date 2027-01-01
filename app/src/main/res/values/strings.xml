@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">MiracleTube</string>
+    <string name="search">Search YouTube</string>
+    <string name="clear">Clear search</string>
+    <string name="playback_preferences">Playback preferences</string>
+    <string name="quality">Video quality</string>
+    <string name="quality_hint" tools:ignore="Typos">Choose your preferred maximum. MiracleTube uses AVC1 (H.264) and prioritizes hardware decoding. Available quality depends on the video and device.</string>
+    <string name="target">Up to %1$s</string>
+    <string name="explore">All</string>
+    <string name="channels">Channels</string>
+    <string name="videos">Videos</string>
+    <string name="shorts">Shorts</string>
+    <string name="streams">Live</string>
+    <string name="channel">Channel</string>
+    <string name="view_channel">View %1$s channel</string>
+    <string name="channel_error">Couldn’t load this channel. Check the link or try again.</string>
+    <string name="no_uploads">No public uploads here yet</string>
+    <string name="subscribers">%1$s subscribers</string>
+    <string name="uploads">%1$s videos</string>
+    <string name="no_matches">No results found</string>
+    <string name="show_more">Show more</string>
+    <string name="show_less">Show less</string>
+    <string name="search_intro">Search for a video or channel</string>
+    <string name="search_help">You can also paste a YouTube link or enter a channel handle.</string>
+    <string name="gaming">Gaming</string>
+    <string name="tech">Tech</string>
+    <string name="sports">Sports</string>
+    <string name="nature">Nature</string>
+    <string name="science">Science</string>
+    <string name="food">Food</string>
+    <string name="home">Home</string>
+    <string name="history">History</string>
+    <string name="saved">Saved</string>
+    <string name="history_empty">No watch history yet</string>
+    <string name="history_hint">Videos you play will appear here on this device.</string>
+    <string name="saved_empty">Save videos for later</string>
+    <string name="saved_hint">Tap a bookmark to keep a video in your collection.</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_confirm">Clear watch history on this device?</string>
+    <string name="save">Save</string>
+    <string name="unsave">Remove from saved</string>
+    <string name="share">Share</string>
+    <string name="retry">Try again</string>
+    <string name="try_search">Try a different search or paste a YouTube video link.</string>
+    <string name="load_error">Couldn’t load videos</string>
+    <string name="youtube_unavailable">YouTube didn’t return a playable result. Try again or choose another video.</string>
+    <string name="offline">Can’t connect to YouTube. Check your internet connection and try again.</string>
+    <string name="rate_limited">YouTube is limiting requests on this network. Please try again later.</string>
+    <string name="no_avc" tools:ignore="Typos">No compatible AVC1 stream is available for this video.</string>
+    <string name="stream_failed">This stream couldn’t play. Try a lower quality or reload the video.</string>
+    <string name="open_youtube">Open in YouTube</string>
+    <string name="live">LIVE</string>
+    <string name="views">%1$s views</string>
+    <string name="related">Up next</string>
+    <string name="back">Go back</string>
+    <string name="to_landscape">Rotate to landscape</string>
+    <string name="to_portrait">Rotate to portrait</string>
+    <string name="loading_video">Checking available streams…</string>
+    <string name="loading_format">Waiting for video…</string>
+    <string name="adaptive" tools:ignore="Typos">Auto · AVC1</string>
+    <string name="stats">Playback details</string>
+    <string name="hardware">Hardware</string>
+    <string name="software">Software</string>
+    <string name="decoder">Decoder</string>
+    <string name="format">Video format</string>
+    <string name="dropped">Frames dropped</string>
+    <string name="dropped_count">%1$d of %2$d</string>
+    <string name="buffer">Buffered ahead</string>
+    <string name="duration_seconds">%1$d s</string>
+    <string name="done">Done</string>
+    <string name="fallback_notice" tools:ignore="Typos">Trying a lower AVC1 quality</string>
+    <string name="switching">Trying another stream at the same quality</string>
+    <string name="quality_auto">Auto · up to %1$s</string>
+    <string name="quality_note">Auto lowers the quality if the decoder keeps dropping frames. Pick a format to keep that quality for this video.</string>
+    <string name="open_failed">No app can open this link.</string>
+</resources>

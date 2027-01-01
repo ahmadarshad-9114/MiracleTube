@@ -1,0 +1,8 @@
+// Align AGP's built-in Kotlin compiler with NewPipeExtractor's Kotlin metadata.
+buildscript {
+    dependencies { classpath(libs.kotlin.gradle.plugin) }
+}
+
+plugins {
+    alias(libs.plugins.android.application) apply false
+}

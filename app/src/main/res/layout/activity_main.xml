@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/brand"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:paddingStart="14dp"
+        android:paddingEnd="12dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/mark"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_marginEnd="6dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_mark" />
+        <TextView
+            android:id="@+id/heading"
+            style="@style/GlassText.Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:letterSpacing="-0.045"
+            android:text="@string/app_name"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textSize="22sp" />
+        <TextView
+            android:id="@+id/clearHistory"
+            style="@style/GlassText.Action"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:visibility="gone"
+            android:text="@string/clear_history" />
+        <LinearLayout
+            android:id="@+id/actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/search"
+                style="@style/IconButton"
+                android:src="@drawable/ic_search"
+                android:contentDescription="@string/search" />
+            <ImageButton
+                android:id="@+id/preferences"
+                style="@style/IconButton"
+                android:src="@drawable/ic_settings"
+                android:contentDescription="@string/playback_preferences" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/searchBox"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:gravity="center_vertical"
+        android:visibility="gone">
+        <ImageButton
+            android:id="@+id/back"
+            style="@style/IconButton"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/back" />
+        <FrameLayout
+            android:id="@+id/searchField"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1">
+            <EditText
+                android:id="@+id/query"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:singleLine="true"
+                android:paddingStart="14dp"
+                android:paddingEnd="42dp"
+                android:inputType="text"
+                android:importantForAutofill="no"
+                android:imeOptions="actionSearch|flagNoExtractUi"
+                android:hint="@string/search"
+                android:textSize="15sp"
+                android:textColorHint="@color/secondary"
+                android:textColor="@color/white"
+                android:background="@null" />
+            <ImageButton
+                android:id="@+id/clear"
+                style="@style/IconButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="end|center_vertical"
+                android:padding="9dp"
+                android:src="@drawable/ic_close"
+                android:contentDescription="@string/clear" />
+        </FrameLayout>
+        <ImageButton
+            android:id="@+id/submit"
+            style="@style/IconButton"
+            android:src="@drawable/ic_search"
+            android:contentDescription="@string/search" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/topicScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="4dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="14dp">
+        <LinearLayout
+            android:id="@+id/topics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/videos"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false" />
+
+        <LinearLayout
+            android:id="@+id/empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="24dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/emptyTitle"
+                style="@style/GlassText.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textSize="19sp"
+                android:drawablePadding="18dp" />
+            <TextView
+                android:id="@+id/hint"
+                style="@style/GlassText.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="3dp"
+                android:textSize="14sp" />
+        </LinearLayout>
+        <ProgressBar
+            android:id="@+id/loading"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/accent" />
+        <TextView
+            android:id="@+id/retry"
+            style="@style/GlassText.Action"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:visibility="gone"
+            android:text="@string/retry" />
+
+        <View
+            android:id="@+id/dockShade"
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:layout_gravity="bottom"
+            android:background="@drawable/bg_navigation" />
+        <com.example.youtubepro.GlassDock
+            android:id="@+id/dock"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginStart="22dp"
+            android:layout_marginEnd="22dp"
+            android:layout_marginBottom="9dp"
+            android:elevation="9dp"
+            android:padding="5dp"
+            android:orientation="horizontal"
+            android:baselineAligned="false">
+            <TextView android:id="@+id/home" style="@style/GlassText.Tab" android:text="@string/home" />
+            <TextView android:id="@+id/history" style="@style/GlassText.Tab" android:text="@string/history" />
+            <TextView android:id="@+id/saved" style="@style/GlassText.Tab" android:text="@string/saved" />
+        </com.example.youtubepro.GlassDock>
+    </FrameLayout>
+</LinearLayout>
